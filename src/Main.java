@@ -1,22 +1,28 @@
 import java.util.Scanner;
 
 public class Main {
-    public static void main (String[] ar) {
+    public static void main(String []ãr){
 
         Scanner sc = new Scanner(System.in);
 
-        int numero, resultado;
+        String senhaCorreta = "admin@123";
+        String senha;
 
-        numero = sc.nextInt();
+        System.out.print("Insira sua senha: ");
+        senha = sc.nextLine();
 
-        for (int i = 0; i<= numero; i++){
+       while (!senha.equals(senhaCorreta)){
+           System.out.println("Senha incorreta, tente novamente: ");
+           senha = sc.nextLine();
+       }
 
-            resultado = numero * i;
-            System.out.println(numero + " x " + i + " = " + resultado);
-        }
+       System.out.println("Você está logado, seja bem vindo!");
+
+    }
 
 
 
-        sc.close();
+
 }
-}
+
+
