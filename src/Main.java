@@ -1,28 +1,25 @@
 import java.util.Scanner;
 
 public class Main {
-    public static void main(String []ãr){
+    public static void main(String[]ar){
 
-        Scanner sc = new Scanner(System.in);
+    String email;
 
-        String senhaCorreta = "admin@123";
-        String senha;
+    Scanner sc = new Scanner(System.in);
 
-        System.out.print("Insira sua senha: ");
-        senha = sc.nextLine();
+    System.out.println("Insira seu e-mail: ");
+    email = sc.nextLine();
 
-       while (!senha.equals(senhaCorreta)){
-           System.out.println("Senha incorreta, tente novamente: ");
-           senha = sc.nextLine();
-       }
+        while (!email.endsWith(".com") || !email.contains("@")){
+        System.out.println("E-mail invalido, por favor digite novamente");
+        email = sc.nextLine();
+        }
 
-       System.out.println("Você está logado, seja bem vindo!");
+        sc.close();
+
+        System.out.println("E-mail cadastrado com sucesso!");
+
+
 
     }
-
-
-
-
 }
-
-
